@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lan-monitor</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>lan-monitor</h1>
+      <span id="demoBadge" class="badge" hidden data-i18n="demoBadge"></span>
+    </div>
+    <div class="controls">
+      <select id="langSelect" aria-label="Language">
+        <option value="fr">FR</option>
+        <option value="en">EN</option>
+        <option value="es">ES</option>
+      </select>
+      <button id="scanButton" type="button" data-i18n="scanNow"></button>
+    </div>
+  </header>
+
+  <main>
+    <p id="networkInfo" class="info"></p>
+    <p id="scanMessage" class="info" role="status"></p>
+    <p id="errorMessage" class="error" role="alert" hidden></p>
+
+    <section class="cards">
+      <div class="card">
+        <span class="cardValue" id="cardDevices">0</span>
+        <span class="cardLabel" data-i18n="summaryDevices"></span>
+      </div>
+      <div class="card">
+        <span class="cardValue" id="cardOnline">0</span>
+        <span class="cardLabel" data-i18n="summaryOnline"></span>
+      </div>
+      <div class="card">
+        <span class="cardValue" id="cardAlerts">0</span>
+        <span class="cardLabel" data-i18n="summaryAlerts"></span>
+      </div>
+      <div class="card">
+        <span class="cardValue small" id="cardLastScan"></span>
+        <span class="cardLabel" data-i18n="summaryLastScan"></span>
+      </div>
+    </section>
+
+    <section>
+      <div class="sectionHeader">
+        <h2 data-i18n="alertsTitle"></h2>
+        <button id="ackAllButton" type="button" class="secondary" data-i18n="ackAll"></button>
+      </div>
+      <ul id="alertList" class="alertList"></ul>
+    </section>
+
+    <section>
+      <h2 data-i18n="devicesTitle"></h2>
+      <div class="tableWrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="colName"></th>
+              <th data-i18n="colIp"></th>
+              <th data-i18n="colMac"></th>
+              <th data-i18n="colStatus"></th>
+              <th data-i18n="colPorts"></th>
+              <th data-i18n="colLastSeen"></th>
+            </tr>
+          </thead>
+          <tbody id="deviceBody"></tbody>
+        </table>
+      </div>
+      <p id="noDevices" class="info" hidden data-i18n="noDevices"></p>
+    </section>
+
+    <section id="detailPanel" class="detail" hidden>
+      <div class="sectionHeader">
+        <h2 id="detailTitle"></h2>
+        <button id="detailClose" type="button" class="secondary" data-i18n="close"></button>
+      </div>
+      <dl id="detailFields" class="fields"></dl>
+      <form id="labelForm" class="labelForm">
+        <label for="labelInput" data-i18n="labelField"></label>
+        <input id="labelInput" type="text" maxlength="60">
+        <button type="submit" data-i18n="save"></button>
+      </form>
+      <h3 data-i18n="portsTitle"></h3>
+      <div class="tableWrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="colPort"></th>
+              <th data-i18n="colService"></th>
+              <th data-i18n="colStatus"></th>
+              <th data-i18n="colFirstSeen"></th>
+            </tr>
+          </thead>
+          <tbody id="portBody"></tbody>
+        </table>
+      </div>
+      <p id="noPorts" class="info" hidden data-i18n="noPorts"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="footerNote"></p>
+    <p>(c) 2026 Guillermo Perez</p>
+  </footer>
+
+  <script type="module" src="/static/js/main.js"></script>
+</body>
+</html>

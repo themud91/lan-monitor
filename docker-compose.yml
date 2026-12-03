@@ -1,0 +1,8 @@
+services:
+  lan-monitor:
+    build: .
+    environment:
+      LANMON_DEMO: "1"
+    ports:
+      # accessible seulement depuis ce poste, l'API n'a pas d'authentification
+      - "127.0.0.1:8000:8000"

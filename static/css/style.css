@@ -1,0 +1,264 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: black;
+  color: gainsboro;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+header,
+main,
+footer {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid teal;
+}
+
+.brand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+h1 {
+  margin: 0;
+  color: cyan;
+  font-size: 1.5rem;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: white;
+}
+
+h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1rem;
+  color: white;
+}
+
+.badge {
+  padding: 0.15rem 0.6rem;
+  border: 1px solid orange;
+  border-radius: 1rem;
+  color: orange;
+  font-size: 0.8rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+button,
+select,
+input {
+  font: inherit;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid teal;
+  border-radius: 0.3rem;
+  background: darkslategray;
+  color: white;
+}
+
+button {
+  cursor: pointer;
+  background: teal;
+}
+
+button.secondary {
+  background: darkslategray;
+}
+
+button:hover:not(:disabled) {
+  border-color: cyan;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid cyan;
+}
+
+section {
+  margin-top: 1.5rem;
+}
+
+.sectionHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.info {
+  margin: 0.25rem 0;
+  color: lightgray;
+}
+
+.error {
+  margin: 0.5rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid red;
+  border-radius: 0.3rem;
+  color: white;
+  background: darkred;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.card {
+  flex: 1 1 9rem;
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem 1rem;
+  border: 1px solid teal;
+  border-radius: 0.4rem;
+  background: darkslategray;
+}
+
+.cardValue {
+  color: cyan;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.cardValue.small {
+  font-size: 1rem;
+  line-height: 2.7rem;
+}
+
+.cardLabel {
+  color: lightgray;
+  font-size: 0.85rem;
+}
+
+.alertList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.alertItem {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border-left: 4px solid orange;
+  border-radius: 0.3rem;
+  background: darkslategray;
+}
+
+.alertDate {
+  color: lightgray;
+  font-size: 0.8rem;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: darkslategray;
+}
+
+th,
+td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid black;
+  text-align: left;
+  white-space: nowrap;
+}
+
+th {
+  background: teal;
+  color: white;
+  font-size: 0.85rem;
+}
+
+.nameButton {
+  padding: 0;
+  border: none;
+  background: none;
+  color: cyan;
+  text-decoration: underline;
+}
+
+.statusOnline {
+  color: limegreen;
+}
+
+.statusOffline {
+  color: lightgray;
+}
+
+.detail {
+  padding: 1rem;
+  border: 1px solid teal;
+  border-radius: 0.4rem;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 1rem;
+  margin: 0 0 1rem;
+}
+
+.fields dt {
+  color: lightgray;
+}
+
+.fields dd {
+  margin: 0;
+  word-break: break-all;
+}
+
+.labelForm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+footer {
+  margin-top: 2rem;
+  border-top: 1px solid teal;
+  color: lightgray;
+  font-size: 0.85rem;
+}
+
+footer p {
+  margin: 0.25rem 0;
+}
